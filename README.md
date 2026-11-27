@@ -1,15 +1,17 @@
+![DOOMIT: HELLGATE Banner](assets/banner.png)
+
 <div align="center">
 
-<!-- Banner Image -->
-<img src="assets/banner.png" alt="DOOMIT: HELLGATE Banner" width="100%" />
+<br>
 
-
-<!-- Logo Emblem -->
-<img src="assets/logo.png" alt="DOOMIT Emblem" width="125" />
+<a href="https://justincheriyantiju-glitch.github.io/DOOMIT-Hellgate/">
+  <img src="assets/logo.png" alt="DOOMIT Emblem" width="130" height="130" />
+</a>
 
 # 🔴 DOOMIT: HELLGATE
 ### `Modern Tactical Edition`
 
+[![Play Now](https://img.shields.io/badge/▶_PLAY_ONLINE-DC143C?style=for-the-badge)](https://justincheriyantiju-glitch.github.io/DOOMIT-Hellgate/)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -56,11 +58,11 @@
 
 ## 🚀 How to Play
 
-1. **Download or clone this repository.**
-2. **Open the game's HTML file in a modern web browser.**
+1. **Open the live game link hosted on GitHub Pages:** [Play DOOMIT: HELLGATE](https://justincheriyantiju-glitch.github.io/DOOMIT-Hellgate/)
+2. **Wait for the sector to load in your browser.**
 3. **Start playing!**
 
-> 📌 *No installation or WebGL support is required.*
+> 📌 *No downloads, installation, or WebGL support is required.*
 
 ---
 
