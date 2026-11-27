@@ -1,12 +1,12 @@
 <div align="center">
 
 <!-- Banner Image -->
-<img src="1000044926.png" alt="DOOMIT: HELLGATE Banner" width="100%" />
+<img src="banner.png" alt="DOOMIT: HELLGATE Banner" width="100%" />
 
 <br><br>
 
 <!-- Logo Emblem -->
-<img src="1000044925.png" alt="DOOMIT Emblem" width="140" />
+<img src="logo.png" alt="DOOMIT Emblem" width="140" />
 
 # 🔴 DOOMIT: HELLGATE
 ### `Modern Tactical Edition`
