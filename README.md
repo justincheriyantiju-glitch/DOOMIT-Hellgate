@@ -5,7 +5,7 @@
 
 
 <!-- Logo Emblem -->
-<img src="assets/logo.png" alt="DOOMIT Emblem" width="95" />
+<img src="assets/logo.png" alt="DOOMIT Emblem" width="125" />
 
 # 🔴 DOOMIT: HELLGATE
 ### `Modern Tactical Edition`
